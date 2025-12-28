@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    transition: background-color 0.2s;
+}
+
+/* Class for the red flash effect */
+body.alert-mode {
+    background-color: #ff0000 !important;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 90%;
+}
+
+.idiom-text {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.timer {
+    font-size: 1.5rem;
+    color: #555;
+    margin-bottom: 20px;
+    font-family: monospace;
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.hidden {
+    display: none;
+}
